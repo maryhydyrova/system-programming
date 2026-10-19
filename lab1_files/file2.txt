@@ -1,0 +1,18 @@
+I'm like Linux!
+    1  cd /mnt/c/Users/maryh/system_programming
+    2  ls -l
+    3  cd / && ls -l
+    4  uname -r
+    5  cd /mnt/c/Users/maryh/system_programming
+    6  echo "I like Linux!"
+    7  history
+    8  mkdir lab1_files && touch lab1_files/file{1,2,3}.txt
+    9  s lab1_files
+   10  ls lab1_files
+   11  rm lab1_files/file1.txt.
+   12  rm lab1_files/file1.txt
+   13  sudo apt update && sudo apt install -y trash-cli
+   14  trash-put lab1_files/file3.txt
+   15  trash-list
+   16  echo "I'm like Linux!" > lab1_files/file2.txt
+   17  history >> lab1_files/file2.txt
